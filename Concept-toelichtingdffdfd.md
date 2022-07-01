@@ -1,5 +1,0 @@
-Welkom op de wiki!
-
-Dit ‘ERP-systeem’ gaat standaard bestaan uit een aantal modules. Dit zijn modules die binnen ieder bedrijf gebruikt worden. Denk hierbij bijvoorbeeld aan; werkorders, dashboard, voorraadbeheer, relatiebeheer en planning. Hier betaalt de klant een standaard vergoeding voor.
-Echter heeft dit systeem meer te bieden. Er worden daarnaast een aantal andere modules ontwikkeld, die een klant erbij kan kopen voor een relatief kleine vergoeding. Denk hierbij bijvoorbeeld aan; offertes, visuele weergave/projectplanning, emballagebeheer, etc. 
-Mocht de klant hiermee nog niet tevreden zijn, is het mogelijk om maatwerk aan te vragen. Dit wordt in de vorm van een module gerealiseerd en toegevoegd aan de applicatie. Er zijn twee vormen maatwerk; exclusief en gedeeld maatwerk. Als een klant kiest voor exclusief maatwerk betekent dat dat de ontwikkelde module alléén voor die klant gebruikt wordt. Als een klant kiest voor gedeeld maatwerk, wordt de ontwikkelde module aan het ‘pakket’ toegevoegd waar andere klanten ook uit kunnen kiezen. Exclusief maatwerk heeft vanzelfsprekend een hogere vergoeding.
